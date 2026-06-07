@@ -1,0 +1,6 @@
+{
+  "name": "TinySeed",
+  "description": "An educational, beginner-friendly simulator to understand investing basics, growth, and risk using simple options with a mock investment experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
